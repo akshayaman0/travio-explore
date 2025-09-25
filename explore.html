@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Travio</title>
+  <link href="https://fonts.googleapis.com/css?family=Inter:400,700" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', Arial, sans-serif; background: #f4f4f7; margin: 0; }
+    .navbar { background: #fff; padding: 16px 40px; display: flex; align-items: center; border-bottom: 1px solid #eaeaea; }
+    .navbar-title { font-weight: bold; font-size: 1.4rem; margin-right: 40px; letter-spacing: 1px; }
+    .navbar-menu a { margin: 0 18px; color: #555; text-decoration: none; font-weight: 500; }
+    .navbar-menu a.active { color: #5076FF; border-bottom: 2px solid #5076FF; }
+    .search-bar { margin-left: auto; margin-right: 20px; }
+    .search-bar input { padding: 8px 16px; font-size: 1rem; border-radius: 5px; border: 1px solid #eaeaea; }
+    .icon { margin-left: 24px; width: 28px; height: 28px; border-radius: 50%; background: #eaeaea; display: inline-block; }
+    .main-header { text-align: center; font-size: 1.5rem; margin: 32px 0 24px 0; }
+    .section-title { font-size: 1.1rem; font-weight: bold; margin: 28px 38px 14px 38px; }
+    .container { margin: 0 38px; }
+    .connect-row, .sponsored-row { display: flex; gap: 18px; flex-wrap: wrap; }
+    .profile-card, .sponsor-card { background: #fff; box-shadow: 0 2px 9px #dedede55; border-radius: 14px; padding: 18px; width: 235px; position: relative; }
+    .profile-card .user { font-weight: 700; font-size: 1.1rem; }
+    .profile-card .profile-img { width: 32px; height: 32px; border-radius: 50%; background: #e0e0e0; display: inline-block; margin-right: 8px; }
+    .profile-actions, .sponsor-actions { margin-top: 12px; }
+    .profile-actions button, .sponsor-actions button { margin-right: 7px; padding: 6px 16px; border: none; border-radius: 4px; font-size: 0.96rem; cursor: pointer; }
+    .profile-actions .accept, .sponsor-actions .accept { background: #34c759; color: #fff; }
+    .profile-actions .decline, .sponsor-actions .decline { background: #ff3b30; color: #fff; }
+
+    .sponsored-header { display: flex; justify-content: space-between; align-items: center; }
+    .community-row { display: flex; gap: 18px; margin-top: 32px; }
+    .event-card { width: 200px; background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 1px 5px #ccc; text-align: center; }
+    .event-card img { width: 100%; height: 104px; object-fit: cover; }
+    .event-title { font-weight: bold; margin: 14px 0 3px 0; }
+    .event-desc { font-size: 0.93rem; color: #666; margin-bottom: 11px; }
+    .footer { margin-top: 48px; padding: 30px 38px 30px 38px; background: #f6f6f6; color: #798; display: flex; justify-content: space-between; align-items: flex-end; border-top: 1px solid #eaeaea; }
+    .footer-links { display: flex; flex-direction: column; gap: 6px; }
+    .footer-title { font-size: 1.2rem; font-weight: bold; color: #444; }
+    .postit { background: #ffee95; color: #313; font-size: 1.1rem; padding: 24px 20px; border-radius: 7px; font-family: monospace; }
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <span class="navbar-title">Travio</span>
+    <div class="navbar-menu">
+      <a href="#" class="active">Explore</a>
+      <a href="#">My Trips</a>
+      <a href="#">Community</a>
+      <a href="#">Nearby Essentials</a>
+    </div>
+    <div class="search-bar">
+      <input type="text" placeholder="Search">
+    </div>
+    <span class="icon"></span>
+    <span class="icon"></span>
+  </div>
+  <div class="main-header">Find your people, Plan your adventures</div>
+  <div class="section-title">Connect with Fellow Travellers <button style="float:right;background:#5076FF;color:#fff;padding:6px 14px;border:none;border-radius:7px;cursor:pointer;">--- </button></div>
+  <div class="container connect-row">
+    <div class="profile-card">
+      <div><span class="profile-img"></span><span class="user">Amrit <span style="color:#5076FF;">&#128100;</span></span></div>
+      <div>Tokyo is less a city and more a living, breathing machine of perfect efficiency and dazzling chaos.The transportation system deserves an award; the trains are immaculate, punctual to the second, and make navigating this immense metropolis surprisingly stress-free.
+</div>
+      <div class="profile-actions">
+        <button class="accept">Intrested</button>
+        <button class="decline">Dismiss</button>
+      </div>
+    </div>
+    <!--similar profile cards: -->
+    <div class="profile-card"> 
+      <div><span class="profile-img"></span><span class="user">Rayan <span style="color:#5076FF;">&#128100;</span></span></div>
+      <div>The view of the Fitz Roy massif at sunrise after a freezing overnight camp was a moment I will never forget. For serious hikers, the trails themselves are incredibly rewarding.Booking campsites and refugios months in advance was necessary, which removed a lot of spontaneity from the journey.
+
+</div>
+      <div class="profile-actions">
+        <button class="accept">Intrested</button>
+        <button class="decline">Dismiss</button>
+      </div>
+    </div>
+    <!-- similar profile cards: -->
+    <div class="profile-card"> 
+      <div><span class="profile-img"></span><span class="user">juliet <span style="color:#5076FF;">&#128100;</span></span></div>
+      <div>the beautiful beach (clean sand, clear water) and the diligent service from the pool attendants. However, the flaws outweighed the benefits. The main buffet was a constant letdown—large-scale production leading to bland, lukewarm, and repetitive food.</div>
+      <div class="profile-actions">
+        <button class="accept">Intrested</button>
+        <button class="decline">Dismiss</button>
+      </div>
+    </div>
+    <!--similar profile cards: -->
+    <div class="profile-card"> 
+      <div><span class="profile-img"></span><span class="user">Manik <span style="color:#5076FF;">&#128100;</span></span></div>
+      <div>Venice is, without a doubt, one of the most beautiful and unique cities on the planet. Walking the labyrinthine alleyways, crossing the hundreds of tiny bridges, and seeing St. Mark's Basilica sparkle at sunrise is a deeply romantic and unforgettable experience.</div>
+      <div class="profile-actions">
+        <button class="accept">Intrested</button>
+        <button class="decline">Dismiss</button>
+      </div>
+     </div>
+     <!---->
+    <div class="profile-card"> 
+      <div><span class="profile-img"></span><span class="user">Sofiya <span style="color:#5076FF;">&#128100;</span></span></div>
+      <div>The absolute magic, however, was the Alaskan scenery. Sailing through Glacier Bay National Park and watching enormous chunks of ice calve into the water, surrounded by seals and whales, was a truly humbling and five-star natural experience.
+</div>
+      <div class="profile-actions">
+        <button class="accept">Intrested</button>
+        <button class="decline">Dismiss</button>
+      </div>
+     </div>
+     <!--one more -->
+    <div class="profile-card"> 
+      <div><span class="profile-img"></span><span class="user">Tejas <span style="color:#5076FF;">&#128100;</span></span></div>
+      <div>The resort is aesthetically pleasing, but the quality of the core all-inclusive experience does not justify the premium price. We left feeling that the service was closer to a three-star facility dressed up as a five-star.</div>
+      <div class="profile-actions">
+        <button class="accept">Intrested</button>
+        <button class="decline">Dismiss</button>
+      </div>
+     </div>
+  </div>
+
+  <!--sponsored trips-->
+  <!--sps1  -->
+  <div class="section-title" style="margin-top:40px;">Sponsored Trips <span style="float:right;">HighTrail Adventures</span></div>
+  <div class="container sponsored-row">
+    <div class="sponsor-card">
+      <div><span class="profile-img"></span><span class="user"> <b><i>WanderLuxe Treks</i></b></span></div>
+      <div>Experience the magic of Alibaug Beach Weekend Retreat. Departure from Mumbai gateway, including ferry transfers, 2-night villa stay and guided beachside activities.</div>
+      <div class="sponsor-actions">
+        <button class="accept">Book</button>
+        <button class="decline">Remove</button>
+        <button class="message">Details</button>
+      </div>
+    </div>
+    <!--sps2  -->
+    <div class="sponsor-card"> 
+      <div><span class="profile-img"></span><span class="user"><b><i>Mountain Treks</i></b></span></div>
+      <div>Begin your day by meeting your guide at Tokyo Station or Shinjuku Station. Board a comfortable bus and head to Hakone, a picturesque town known for its hot springs and stunning views of Mt. Fuji.
+</div>
+      <div class="sponsor-actions">
+        <button class="accept">Book</button>
+        <button class="decline">Remove</button>
+        <button class="message">Details</button>
+      </div>
+     </div>
+     <!--sps3  -->
+      <div class="sponsor-card"> 
+        <div><span class="profile-img"></span><span class="user"><b><i>HighTrail Adventures</i></b></span></div>
+        <div>Adventure through exotic locations with the best guides. All inclusive packages available. Limited period offer.</div>
+        <div class="sponsor-actions">
+          <button class="accept">Book</button>
+          <button class="decline">Remove</button>
+          <button class="message">Details</button>
+        </div>
+        </div>
+        <!--sps4  -->
+    <div class="sponsor-card"> 
+      <div><span class="profile-img"></span><span class="user"><b><i>Superior Treks</i></b></span></div>
+      <div>In the heart of Dubai, set within a short distance of Burj Khalifa and The Dubai Fountain, Luxury Burj Khalifa&Fountain View Apartments Steps to Dubai Mall offers free WiFi, air conditioning and more...</div>
+      <div class="sponsor-actions">
+        <button class="accept">Book</button>
+        <button class="decline">Remove</button> 
+        <button class="message">Details</button>
+      </div>
+    </div>
+  </div>
+  
+  <div class="section-title">Community Events</div>
+  <div class="container community-row">
+    <div class="event-card">
+      <img src="onam.jpg" alt="Onam">
+      <div class="event-title">Onam</div>
+      <div class="event-desc">Kerala Famous Festival</div>
+    </div>
+    <div class="event-card">
+      <img src="hornbill festival.jpg" alt="HornBill">
+      <div class="event-title">HornBill</div>
+      <div class="event-desc">Nagaland Famous Festival</div>
+    </div>
+    <div class="event-card">
+      <img src="Rann Utsav.jpg" alt="Rann Utsav">
+      <div class="event-title">Rann Utsav</div>
+      <div class="event-desc">Gujarat Famous Festival</div>
+    </div>
+    <div class="event-card">
+      <img src="hemis.jpg" alt="Hemis">
+      <div class="event-title">Hemis</div>
+      <div class="event-desc">Ladakh Famous Festival</div>
+    </div>
+  </div>
+  <div class="footer">
+    <div>
+      <div class="footer-title">Travio</div>
+      <div class="footer-links">
+        <span>About</span>
+        <span>Authors</span>
+        <span>Active</span>
+        <span>Terms and Conditions</span>
+        <span>Cookie Policy</span>
+      </div>
+    </div>
+    
+  </div>
+</body>
+</html>
